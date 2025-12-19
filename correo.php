@@ -9,12 +9,13 @@ if (isset($_POST['envair'])) {
         $header.= "reply-to: sublima.solari.25@gmail.com" . "\r\n ";
         $header.= "x-mailer: php/" . phpversion();
         $mail = mail($email,$asunto,$msg,$header);
-        echo $mail;
-        if ($mail) {
-            echo "<h4>Mail enviado</h4>";
-        }
+        echo mail;
+        //if ($mail) {
+        //    echo "<h4>Mail enviado</h4>";
+        //}
     }
 
 
 }
+
 
